@@ -35,25 +35,11 @@ window.LUMEA_WORKS = {
     { title: "シニア猫のペットシッター", kind: "訪問サービス・事前相談", cat: "店舗・サービス", thumb: "works/nyagomi.webp", full: "works/nyagomi-full.webp", video: "videos/nyagomi.mp4" }
   ],
   stamps: [
-    { title: "動く♪バーニーズの日常①", tag: "バーニーズ / 日常の返事 / 動くスタンプ", img: "stamps/work-37800771.webp", href: "https://store.line.me/stickershop/product/37800771/ja" },
-    { title: "チワワの大きな文字・丁寧な敬語40", tag: "チワワ / 丁寧な敬語", img: "stamps/work-37329690.webp", href: "https://store.line.me/stickershop/product/37329690/ja" },
-    { title: "動く♪ふわもこトイプードルの日常①", tag: "トイプードル / 日常の返事 / 動くスタンプ", img: "stamps/work-37635927.webp", href: "https://store.line.me/stickershop/product/37635927/ja" },
-    { title: "ゴールデンの家族連絡40", tag: "ゴールデン / 家族連絡", img: "stamps/work-37329983.webp", href: "https://store.line.me/stickershop/product/37329983/ja" },
-    { title: "ブラックタンダックスの丁寧な敬語40", tag: "ダックス / 丁寧な敬語", img: "stamps/work-37352565.webp", href: "https://store.line.me/stickershop/product/37352565/ja" },
-    { title: "チワワ やさしい気づかいと応援40", tag: "チワワ / 気づかい・応援", img: "stamps/work-37419871.webp", href: "https://store.line.me/stickershop/product/37419871/ja" },
-    { title: "動く♪ゴールデンの日常①", tag: "ゴールデン / 日常の返事 / 動くスタンプ", img: "stamps/work-37575769.webp", href: "https://store.line.me/stickershop/product/37575769/ja" },
-    { title: "動く♪こげ茶トイプードルの日常②", tag: "トイプードル / 日常の返事 / 動くスタンプ", img: "stamps/work-37588826.webp", href: "https://store.line.me/stickershop/product/37588826/ja" },
-    { title: "動く♪チワワの日常①", tag: "チワワ / 日常の返事 / 動くスタンプ", img: "stamps/work-37575766.webp", href: "https://store.line.me/stickershop/product/37575766/ja" },
-    { title: "動く♪黒カニヘンダックスの日常①", tag: "ダックス / 日常の返事 / 動くスタンプ", img: "stamps/work-37575716.webp", href: "https://store.line.me/stickershop/product/37575716/ja" },
-    { title: "ダックスの大きな文字・日常40", tag: "ダックス / 日常の返事", img: "stamps/work-37329881.webp", href: "https://store.line.me/stickershop/product/37329881/ja" },
-    { title: "ゴールデンの丁寧な敬語40", tag: "ゴールデン / 丁寧な敬語", img: "stamps/work-37329676.webp", href: "https://store.line.me/stickershop/product/37329676/ja" },
-    { title: "ダックスの大きな文字・丁寧な敬語40", tag: "ダックス / 丁寧な敬語", img: "stamps/work-37329675.webp", href: "https://store.line.me/stickershop/product/37329675/ja" },
-    { title: "チワワの家族連絡・大きな文字40", tag: "チワワ / 家族連絡", img: "stamps/work-37329918.webp", href: "https://store.line.me/stickershop/product/37329918/ja" },
-    { title: "ブラックタンダックスの家族連絡40", tag: "ダックス / 家族連絡", img: "stamps/work-37352590.webp", href: "https://store.line.me/stickershop/product/37352590/ja" },
-    { title: "黒タンダックス やさしい気づかいと応援40", tag: "ダックス / 気づかい・応援", img: "stamps/work-37419863.webp", href: "https://store.line.me/stickershop/product/37419863/ja" },
-    { title: "ゴールデン やさしい気づかいと応援40", tag: "ゴールデン / 気づかい・応援", img: "stamps/work-37419875.webp", href: "https://store.line.me/stickershop/product/37419875/ja" },
-    { title: "ゴールデン 冬と年末年始40", tag: "ゴールデン / 季節の言葉", img: "stamps/work-37442093.webp", href: "https://store.line.me/stickershop/product/37442093/ja" },
-    { title: "カメラ好き茶トラ猫の日常40", tag: "茶トラ猫 / カメラ", img: "stamps/work-37329674.webp", href: "https://store.line.me/stickershop/product/37329674/ja" },
-    { title: "シェルティ「ありがとう！」", tag: "シェルティ / 眉なし・制作サンプル・ショップ未掲載", img: "stamps/work-sheltie-thanks-no-brows.webp", href: "" }
+    {"title": "チワワ", "tag": "制作サンプル", "img": "stamps/sample-no-brows-chihuahua.webp", "href": ""},
+    {"title": "ダックス（濃い赤茶）", "tag": "制作サンプル", "img": "stamps/sample-no-brows-dachshund-red.webp", "href": ""},
+    {"title": "ダックス（薄茶）", "tag": "制作サンプル", "img": "stamps/sample-no-brows-dachshund-light.webp", "href": ""},
+    {"title": "ゴールデン（子犬）", "tag": "制作サンプル", "img": "stamps/sample-no-brows-golden-puppy.webp", "href": ""},
+    {"title": "ゴールデン（成犬）", "tag": "制作サンプル", "img": "stamps/sample-no-brows-golden-adult.webp", "href": ""},
+    {"title": "シェルティ「ありがとう！」", "tag": "制作サンプル", "img": "stamps/work-sheltie-thanks-no-brows.webp", "href": ""}
   ]
 };
