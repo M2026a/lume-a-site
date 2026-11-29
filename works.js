@@ -35,6 +35,7 @@ window.LUMEA_WORKS = {
     { title: "シニア猫のペットシッター", kind: "訪問サービス・事前相談", cat: "店舗・サービス", thumb: "works/nyagomi.webp", full: "works/nyagomi-full.webp", video: "videos/nyagomi.mp4" }
   ],
   stamps: [
+    { title: "カメラ好き茶トラ猫の日常40", tag: "茶トラ猫 / カメラ", img: "stamps/work-37329674.webp", href: "https://store.line.me/stickershop/product/37329674/ja" },
     {"title": "チワワ", "tag": "制作サンプル", "img": "stamps/sample-no-brows-chihuahua.webp", "href": ""},
     {"title": "ダックス（濃い赤茶）", "tag": "制作サンプル", "img": "stamps/sample-no-brows-dachshund-red.webp", "href": ""},
     {"title": "ダックス（薄茶）", "tag": "制作サンプル", "img": "stamps/sample-no-brows-dachshund-light.webp", "href": ""},
