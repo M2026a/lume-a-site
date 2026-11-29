@@ -54,6 +54,6 @@ window.LUMEA_WORKS = {
     { title: "ゴールデン やさしい気づかいと応援40", tag: "ゴールデン / 気づかい・応援", img: "stamps/work-37419875.webp", href: "https://store.line.me/stickershop/product/37419875/ja" },
     { title: "ゴールデン 冬と年末年始40", tag: "ゴールデン / 季節の言葉", img: "stamps/work-37442093.webp", href: "https://store.line.me/stickershop/product/37442093/ja" },
     { title: "カメラ好き茶トラ猫の日常40", tag: "茶トラ猫 / カメラ", img: "stamps/work-37329674.webp", href: "https://store.line.me/stickershop/product/37329674/ja" },
-    { title: "シェルティ「ありがとう！」", tag: "シェルティ / 制作サンプル・ショップ未掲載", img: "stamps/work-sheltie-thanks.webp", href: "" }
+    { title: "シェルティ「ありがとう！」", tag: "シェルティ / 眉なし・制作サンプル・ショップ未掲載", img: "stamps/work-sheltie-thanks-no-brows.webp", href: "" }
   ]
 };
